@@ -24,15 +24,17 @@ Se PowerShell non trova `swipl`, imposta il percorso di SWI-Prolog nella stessa 
 $env:SWIPL = "C:\Program Files\swipl\bin\swipl.exe"
 ```
 
-### macOS e Linux
+### macOS
+
+Fai doppio clic su [Avvia.command](Avvia.command) oppure esegui `./Avvia.command` dalla cartella del progetto. Lo script cerca Python con Tk 9 e include il percorso di SWI-Prolog sul disco T7.
+
+### Linux
 
 Apri il terminale nella cartella del progetto ed esegui
 
 ```sh
 python3 -m view.app
 ```
-
-Su macOS puoi anche fare doppio clic su [Avvia.command](Avvia.command).
 
 ### Simulazione
 
