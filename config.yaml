@@ -1,0 +1,7 @@
+ricerca:
+  # Secondi disponibili per ogni esecuzione di BFS o A*. Usa un intero positivo.
+  tempo_massimo_secondi: 15
+  # Limite iniziale della griglia, da calibrare con i pianificatori.
+  massimo_celle: 900
+  massimo_stati: 100000
+  massimo_distanze: 100000
